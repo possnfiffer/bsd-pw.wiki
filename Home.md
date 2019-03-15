@@ -12,6 +12,6 @@ Dell Latitude 5580 running up to date FreeBSD-RELEASE. I upgrade ASAP when new r
 I have three desktops running FreeBSD-RELEASE. They're all ASUS motherboards, EVGA graphics cards (one of the machines has a built in graphics card in the ASUS motherboard), Cooler Master EVO 212 cooling towers that keep the processors cool (I use arctic silver thermal paste in between the processor and the cooling tower also the towers have fans attached to them), AMD processors, two FX 6300's and an older Phenom II, both are 6-core, each with 8GB DDR3 ram, SSD's in all, smallest spinning HDD is 1TB largest is 4TB. I use ZFS mirrors in with the 3TB drives as well as the 4TB drives for redundancy.
 
 ### Firewalls
-[Bare-bones router with 120GB SSD and 8GB ram](https://www.amazon.com/Firewall-Appliance-Gigabit-AES-NI-Barebone/dp/B072ZTCNLK/)
-[EdgeRouter Lite from Ubiquiti](https://store.ui.com/products/edgerouter-lite)
-[SG-1000 from Netgate](https://www.netgate.com/solutions/pfsense/sg-1000.html)
+## 1 [Bare-bones router with 120GB SSD and 8GB ram](https://www.amazon.com/Firewall-Appliance-Gigabit-AES-NI-Barebone/dp/B072ZTCNLK/)
+## 2 [EdgeRouter Lite from Ubiquiti](https://store.ui.com/products/edgerouter-lite)
+## 3 [SG-1000 from Netgate](https://www.netgate.com/solutions/pfsense/sg-1000.html)
