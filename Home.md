@@ -2,6 +2,7 @@
 
 ## Training
 [Intro to FreeBSD Workshop](https://github.com/possnfiffer/bsd-pw/blob/gh-pages/docs/Intro_to_FreeBSD_Workshop.md)
+[Setting up Python on FreeBSD](https://github.com/possnfiffer/bsd-pw/blob/gh-pages/docs/Install_Python_on_Freebsd.md)
 
 ## Configs I'm currently using
 [.tcshrc](http://bsd.pw/config/tcshrc) This goes in the home folder with a dot(.) at the start. _ex_ **mv tcshrc ~/.tcshrc**
