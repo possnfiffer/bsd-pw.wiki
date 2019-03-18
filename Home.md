@@ -5,6 +5,8 @@
 
 [Setting up Python on FreeBSD](https://github.com/possnfiffer/bsd-pw/blob/gh-pages/docs/Install_Python_on_Freebsd.md)
 
+[Setting up Nextcloud in a FreeBSD Jail](https://github.com/possnfiffer/bsd-pw/blob/gh-pages/docs/Install_Nextcloud_on_FreeBSD_in_Jail.md)
+
 ## Configs I'm currently using
 [.tcshrc](http://bsd.pw/config/tcshrc) This goes in the home folder with a dot(.) at the start. _ex_ **mv tcshrc ~/.tcshrc**
 ***
