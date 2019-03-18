@@ -8,10 +8,10 @@
 [Setting up Nextcloud in a FreeBSD Jail](https://github.com/possnfiffer/bsd-pw/blob/gh-pages/docs/Install_Nextcloud_on_FreeBSD_in_Jail.md)
 
 ## Configs I'm currently using
-[.tcshrc](http://bsd.pw/config/tcshrc) This goes in the home folder with a dot(.) at the start. _ex_ **mv tcshrc ~/.tcshrc**
+[.tcshrc](http://bsd.pw/config/tcshrc) This goes in the home folder with a dot(.) at the start. _ex_ **fetch http://BSD.pw/config/tcshrc && mv tcshrc ~/.tcshrc**
 ***
 
-[.vimrc](http://bsd.pw/config/vimrc) This goes in the home folder with a dot(.) at the start. Also I use a vimtmp directory. _ex_ **mkdir ~/vimtmp && mv vimrc ~/.vimrc**
+[.vimrc](http://bsd.pw/config/vimrc) This goes in the home folder with a dot(.) at the start. Also I use a vimtmp directory. _ex_ **mkdir ~/vimtmp && fetch http://BSD.pw/config/vimrc && mv vimrc ~/.vimrc**
 
 ## Hardware I'm currently using
 
